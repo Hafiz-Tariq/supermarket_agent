@@ -1,8 +1,6 @@
 # Campus Mart Customer Assistant
 
 Name: Hafiz Tariq
-Roll Number: ADD_ROLL_NUMBER
-Class: ADD_CLASS
 
 A small customer assistant for Campus Mart supermarket. It answers two kinds of
 questions:
