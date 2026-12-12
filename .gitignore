@@ -1,0 +1,19 @@
+# secrets
+.env
+.env.*
+*.key
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# tools
+.idea/
+.vscode/
+.ipynb_checkpoints/
+
+# run artifacts
+run_output.txt
